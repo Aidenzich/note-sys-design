@@ -4,6 +4,8 @@ Synthetic Monitoring（合成監控）會定期模擬使用者請求，從外部
 
 本文從一個實際 staging 事件出發，整理業界常見的告警判定方式，以及一套可逐步演進到 Production SLO 的設計。
 
+延伸閱讀（互補篇，談被動偵測與去重）：[告警偵測與去重的權衡：Trace-based 偵測、採樣互動與 Incident 去重](trace-alerting-sampling-dedup.md)
+
 ---
 
 ## 1. 問題：一分鐘的抖動，為什麼看起來故障了五分鐘？
